@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+
+<include file="$(find neo_description)/launch/mmo_500_simulation_ROSDS.launch">
+  <arg name="software_joystick" value="false"/>
+  <arg name="start_gazebo" value="false"/>
+</include>
+
+</launch>
